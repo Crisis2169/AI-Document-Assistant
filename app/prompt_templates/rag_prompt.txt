@@ -1,0 +1,8 @@
+Context:
+{context}
+
+Question:
+{question}
+
+Answer the question using only the context above. Cite the source
+document for any claim you make.
